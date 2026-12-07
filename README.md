@@ -1,0 +1,2 @@
+# kaimosi-RFC
+Rugby news
